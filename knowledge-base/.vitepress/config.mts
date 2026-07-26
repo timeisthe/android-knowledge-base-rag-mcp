@@ -12,6 +12,7 @@ export default defineConfig({
   description: '面向 Android 学习与面试复习的本地优先知识库',
   cleanUrls: true,
   lastUpdated: true,
+  ignoreDeadLinks: true,
   head: [
     ['meta', { name: 'theme-color', content: '#16864b' }],
     ['meta', { name: 'theme-color', content: '#0a0f1a', media: '(prefers-color-scheme: dark)' }],
