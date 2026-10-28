@@ -1,25 +1,31 @@
 ---
-title: 从开发小白到音视频专家
 author: Jhuster
-published: 2017-12-03 15:20:40
-source: https://blog.51cto.com/ticktick/2046899
 category: 音视频/多媒体开发
-subcategory: 入门路线
+created_at: '2026-09-20'
 description: 面向音视频初学者的成长路线，梳理采集、渲染、处理和传输四个核心方向，以及常见平台 API、编解码库和流媒体协议。
 difficulty: beginner
+published: 2017-12-03 15:20:40
+source: https://blog.51cto.com/ticktick/2046899
+subcategory: 入门路线
 tags:
-  - 音视频
-  - 经验
-  - 小白
-  - 音视频开发
+- 音视频
+- 经验
+- 小白
+- 音视频开发
+title: 从开发小白到音视频专家
 type: article
+updated_at: '2026-10-28'
 ---
 
 # 从开发小白到音视频专家
 
+<span id="audio-video-learning-roadmap" class="kb-anchor-offset"></span>
+
 ## 知识摘要
 
 这篇文章面向希望进入音视频领域的初学者，核心观点是：平台 API 应用开发只是基础，长期成长应当与具体业务方向结合。音视频开发可以拆分为采集、渲染、处理、传输四个方向，并通过系统 API、跨平台库、编解码器和传输协议逐步建立完整能力。
+
+如果希望把这些方向串成一次实际播放过程，可以继续阅读 [Android 视频播放全链路：从第一性原理到项目源码](/audio-video/android-video-playback-pipeline#android-video-playback-overview)，按小白版与专业版理解解封装、解码、Surface、图形合成与音画同步。
 
 ## 核心结论
 
